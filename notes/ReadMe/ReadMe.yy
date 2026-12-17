@@ -1,0 +1,12 @@
+{
+  "$GMNotes":"v2",
+  "%Name":"ReadMe",
+  "name":"ReadMe",
+  "openedOnFirstLoad":true,
+  "parent":{
+    "name":"Demo",
+    "path":"Demo.yyp",
+  },
+  "resourceType":"GMNotes",
+  "resourceVersion":"2.0",
+}

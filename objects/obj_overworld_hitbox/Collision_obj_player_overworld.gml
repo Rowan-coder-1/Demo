@@ -1,0 +1,1 @@
+obj_player_status.player_health = 0;
